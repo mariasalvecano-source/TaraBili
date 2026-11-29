@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Products · TaraBili</title>
+  <link rel="stylesheet" href="/styles.css">
+  <style>
+    .page-title { margin: 28px 0 16px; }
+    .product-list { list-style: none; padding: 0; margin: 0; display: grid; grid-template-columns: repeat(auto-fill, minmax(220px, 1fr)); gap: 16px; }
+    .product { background: #fff; border-radius: 12px; overflow: hidden; box-shadow: 0 1px 3px rgb(0 0 0 / 10%); }
+    .product img { width: 100%; aspect-ratio: 1; object-fit: cover; display: block; }
+    .product-body { padding: 12px 14px 16px; }
+    .product h2 { margin: 0 0 6px; font-size: 16px; font-weight: 500; }
+    .price { margin: 0; color: #c62f1f; font-size: 18px; font-weight: 700; }
+    .seller { margin: 6px 0 0; color: #5c5c66; font-size: 14px; }
+    .back { display: inline-block; margin-top: 24px; color: #3d32a8; }
+  </style>
+</head>
+<body>
+  <header class="site-header">
+    <div class="container">
+      <a class="brand" href="/">Tara<b>Bili</b></a>
+    </div>
+  </header>
+
+  <main class="container">
+    <h1 class="page-title">Products</h1>
+    <ul class="product-list">
+      <li class="product">
+        <img src="/img/earbuds.jpg" alt="Wireless earbuds with charging case">
+        <div class="product-body">
+          <h2>Wireless Earbuds with Charging Case</h2>
+          <p class="price">₱899</p>
+          <p class="seller">TechHub PH · Malolos</p>
+        </div>
+      </li>
+      <li class="product">
+        <img src="/img/hoodie.jpg" alt="Cream cotton hoodie">
+        <div class="product-body">
+          <h2>Oversized Cotton Hoodie</h2>
+          <p class="price">₱650</p>
+          <p class="seller">Threads &amp; Co. · Meycauayan</p>
+        </div>
+      </li>
+      <li class="product">
+        <img src="/img/mug.jpg" alt="White ceramic coffee mug">
+        <div class="product-body">
+          <h2>Ceramic Coffee Mug 350 ml</h2>
+          <p class="price">₱199</p>
+          <p class="seller">Casa Bulacan · Baliwag</p>
+        </div>
+      </li>
+    </ul>
+    <a class="back" href="/">← Back to home</a>
+  </main>
+</body>
+</html>
