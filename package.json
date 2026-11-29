@@ -1,0 +1,13 @@
+{
+  "name": "tarabili",
+  "version": "0.1.0",
+  "description": "TaraBili: buy what you love and sell what you offer.",
+  "main": "index.js",
+  "private": true,
+  "scripts": {
+    "start": "node index.js"
+  },
+  "dependencies": {
+    "express": "^4.21.2"
+  }
+}
